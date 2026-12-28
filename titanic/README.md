@@ -19,7 +19,12 @@ Este proyecto realiza un análisis estadístico y visual sobre **Titanic-Dataset
 ## Hallazgos
 * **Distribución por clase y tarifas:** La tercera clase concentraba más del doble de pasajeros que la primera o segunda, mientras que el boleto promedio de primera clase superaba la suma de los boletos de las otras dos clases juntas.
 * **Sexo y edad:** Las mujeres y los niños presentaron tasas de supervivencia significativamente mayores respecto a los hombres adultos.
+
+![Supervivencia por Sexo](images/supervivencia_sexo.png)
+
 * **Acompañamiento:** Viajar acompañado frente a viajar solo mostró diferencias claras en las probabilidades de supervivencia según el tamaño del grupo familiar.
+
+![Supervivencia por Acompañamiento] (images/supervivencia_acompañado.png)
 
 ## Modelado Predictivo y Resultados
 
