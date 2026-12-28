@@ -24,10 +24,19 @@ Este proyecto realiza un análisis estadístico y visual sobre **Titanic-Dataset
 
 * **Acompañamiento:** Viajar acompañado frente a viajar solo mostró diferencias claras en las probabilidades de supervivencia según el tamaño del grupo familiar.
 
-![Supervivencia por Acompañamiento](images/supervivencia_acompañado.png)
+![Supervivencia por Acompañamiento](images/supervivencia_acompanado.png)
 
 ## Modelado Predictivo y Resultados
 
 Se evaluaron **5 algoritmos de clasificación** utilizando validación cruzada estratificada (se mantiene la misma proporción de clases en cada partición de entrenamiento y validación que en el dataset original).
 
 **Conclusión del modelado:** **Gradient Boosting** obtuvo el mejor rendimiento global (**83.39% de exactitud** y **0.7678 de F1-Score**), logrando el mejor equilibrio entre detectar sobrevivientes reales (*Recall*) y evitar falsos positivos (*Precision*).
+
+
+| Modelo | Accuracy | Precision | Recall | F1-Score |
+| :--- | :---: | :---: | :---: | :---: |
+| **Gradient Boosting** | **83.39%** | **82.74%** | **71.92%** | **0.7678** |
+| Random Forest | 82.60% | 84.88% | 66.66% | 0.7460 |
+| Árbol de Decisión | 82.38% | 85.72% | 65.17% | 0.7376 |
+| KNN (Vecinos Cercanos) | 81.03% | 78.08% | 70.47% | 0.7396 |
+| Regresión Logística | 80.92% | 77.01% | 71.91% | 0.7425 |
