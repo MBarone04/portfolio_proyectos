@@ -24,7 +24,7 @@ Este proyecto realiza un análisis estadístico y visual sobre **Titanic-Dataset
 
 * **Acompañamiento:** Viajar acompañado frente a viajar solo mostró diferencias claras en las probabilidades de supervivencia según el tamaño del grupo familiar.
 
-![Supervivencia por Acompañamiento] (images/supervivencia_acompañado.png)
+![Supervivencia por Acompañamiento](images/supervivencia_acompañado.png)
 
 ## Modelado Predictivo y Resultados
 
