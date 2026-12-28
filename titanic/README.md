@@ -3,7 +3,7 @@
 Este proyecto realiza un análisis estadístico y visual sobre **Titanic-Dataset.csv** para identificar los factores demográficos y socioeconómicos que influyeron en la supervivencia de los pasajeros, seguido de la construcción y comparación de modelos de Machine Learning para predecir la supervivencia.
 
 ## 📂 Estructura del Proyecto
-```
+```text
 ├── data/               # Dataset original (Titanic-Dataset.csv)
 ├── notebooks/          # Jupyter Notebook con el análisis completo y gráficos
 ├── images/             # Gráficos exportados del análisis exploratorio
