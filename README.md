@@ -15,5 +15,5 @@ Bienvenido a mi repositorio de proyectos de **Análisis de Datos**. Acá es dond
 
 ## Contacto
 
-* **Linkedin:** [Mariano Joaquín Barone Doallo](www.linkedin.com/in/mariano-joaquin-barone-doallo-09a389374)
+* **Linkedin:** [Mariano Joaquín Barone Doallo](https://www.linkedin.com/in/mariano-joaquin-barone-doallo-09a389374)
 * **Email:** marianbarone04@gmail.com
