@@ -7,6 +7,12 @@ Bienvenido a mi repositorio de proyectos de **Análisis de Datos**. Acá es dond
 * **Visualización:** Matplotlib, Seaborn
 * **Machine Learning:** Scikit-Learn
 
+## Proyectos
+
+| Proyecto | Descripción | Herramientas | Enlace |
+| :--- | :--- | :---: | :---: |
+| **Predicción de Supervivencia (Titanic)** | Limpieza de datos, análisis exploratorio y comparación de modelos de clasificación (Gradient Boosting, Random Forest, KNN, etc.). | `Pandas` `Seaborn` `Scikit-Learn` `Matplotlib` | [Ver proyecto](./titanic) |
+
 ## Contacto
 
 * **Linkedin:** www.linkedin.com/in/mariano-joaquin-barone-doallo-09a389374
